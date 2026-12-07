@@ -1,0 +1,9 @@
+target/
+.idea/
+*.iml
+*.log
+.env
+application-local.properties
+application.properties
+node_modules/
+.DS_Store

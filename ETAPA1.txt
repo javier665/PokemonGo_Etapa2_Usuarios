@@ -1,0 +1,8 @@
+ETAPA 1 - Gateway
+Abrir backend/pom.xml en IntelliJ, ejecutar PokemonApplication (8081).
+Abrir gateway/pom.xml en otra ventana, ejecutar GatewayApplication (8080).
+Abrir http://localhost:8080 en navegador.
+MySQL debe estar activo y usar la configuracion local del backend.
+Probar login, listar, crear, editar y eliminar.
+Frontend servido por Gateway; editar su copia en gateway/src/main/resources/static para cambios visibles.
+No se ha compilado ni ejecutado en este entorno. Documentos originales conservados como referencia, no actualizados.

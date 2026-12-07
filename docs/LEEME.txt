@@ -1,0 +1,12 @@
+PAQUETE DOCUMENTAL - EVALUACIÓN PARCIAL 3 DSY1104 - POKÉMON GO
+
+Incluye:
+01 ERS (requisitos de software)
+02 Documentación de APIs e Integración
+03 Manual de Usuario
+04 Guía de Presentación y Checklist
+Excel original del Anexo 3
+
+IMPORTANTE:
+Los documentos están redactados a partir de los anexos entregados. Los espacios de capturas son marcadores para insertar evidencia real de la aplicación. No se inventaron resultados de pruebas, enlaces GitHub, pantallas ni configuración ejecutada.
+Revisar discrepancias de endpoints y permisos entre Anexo 2 (Word) y Anexo 3 (Excel) antes de entregar.

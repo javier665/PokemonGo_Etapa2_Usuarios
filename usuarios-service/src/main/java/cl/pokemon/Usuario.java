@@ -1,0 +1,2 @@
+package cl.pokemon; import jakarta.persistence.*;import com.fasterxml.jackson.annotation.JsonIgnore;
+@Entity public class Usuario { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id; @Column(nullable=false,unique=true,length=50) public String username; @Column(nullable=false,length=100) public String nombre; @Column(nullable=false,length=20) public String rol; @JsonIgnore @Column(nullable=false) public String passwordHash; }

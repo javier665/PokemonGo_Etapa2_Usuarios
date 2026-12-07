@@ -1,0 +1,2 @@
+CREATE DATABASE IF NOT EXISTS pokemon_db; USE pokemon_db;
+CREATE TABLE IF NOT EXISTS pokemons(id BIGINT AUTO_INCREMENT PRIMARY KEY,nombre VARCHAR(60) NOT NULL,tipo VARCHAR(40),hp INT,ataque INT,defensa INT,velocidad INT);

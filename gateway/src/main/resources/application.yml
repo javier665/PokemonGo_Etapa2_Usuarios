@@ -1,0 +1,40 @@
+  $login = Invoke-RestMethod -Uri "http://localhost:8082/auth/login" -Method Post -ContentType "application/json" -Body $body
+  $login.roleserver:
+  port: 8080
+
+spring:
+  application:
+    name: pokemon-gateway
+  cloud:
+    gateway:
+      routes:
+        - id: acceso
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/acceso
+            - Method=POST
+          filters:
+            - SetPath=/auth/login
+
+        - id: crear-pokemon
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/coleccion
+            - Method=POST
+          filters:
+            - SetPath=/v1/pokemons
+
+        - id: consultar-pokemon
+          uri: http://localhost:8081
+          predicates:
+            - Path=/api/coleccion,/api/coleccion/**
+            - Method=GET,PUT,DELETE
+          filters:
+            - RewritePath=/api/coleccion(?<rest>/.*)?, /v2/pokemons$\{rest}
+
+        - id: usuarios
+          uri: http://localhost:8082
+          predicates:
+            - Path=/api/cuentas,/api/cuentas/**
+          filters:
+            - RewritePath=/api/cuentas(?<rest>/.*)?, /interno/usuarios$\{rest}
